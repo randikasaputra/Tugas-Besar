@@ -1,0 +1,517 @@
+import '../models/course.dart';
+import '../models/quiz.dart';
+
+class DummyDataService {
+  static final List<Course> courses = [
+    // --- Microsoft Word ---
+    Course(
+      id: 'word-1',
+      title: 'Microsoft Word: Pengenalan',
+      description:
+          'Belajar dasar-dasar Microsoft Word mulai dari antarmuka, membuat dokumen baru, menyimpan, dan berbagi file. Cocok untuk pemula!',
+      category: 'word',
+      thumbnailUrl: 'https://images.unsplash.com/photo-1586281380349-632531db7ed4?w=400',
+      level: 'Pemula',
+      moduleCount: 5,
+      duration: '1h 30m',
+      progress: 0.0,
+      isCompleted: false,
+      lessons: [
+        Lesson(
+          id: 'word-1-l1',
+          title: 'Pengenalan Microsoft Word',
+          description: 'Apa itu Microsoft Word dan fungsinya',
+          videoUrl: '',
+          isCompleted: false,
+        ),
+        Lesson(
+          id: 'word-1-l2',
+          title: 'Membuat Dokumen Baru',
+          description: 'Cara membuat dokumen baru dan menyimpannya',
+          videoUrl: '',
+          isCompleted: false,
+        ),
+        Lesson(
+          id: 'word-1-l3',
+          title: 'Format Teks Dasar',
+          description: 'Melatih format dasar pada teks',
+          videoUrl: '',
+          isCompleted: false,
+        ),
+        Lesson(
+          id: 'word-1-l4',
+          title: 'Menyisipkan Tabel dan Gambar',
+          description: 'Cara memasukkan tabel dan gambar ke dokumen',
+          videoUrl: '',
+          isCompleted: false,
+        ),
+        Lesson(
+          id: 'word-1-l5',
+          title: 'Tips & Triage',
+          description: 'Tips penggunaan MS Word sehari-hari',
+          videoUrl: '',
+          isCompleted: false,
+        ),
+      ],
+    ),
+    Course(
+      id: 'word-2',
+      title: 'Microsoft Word: Lanjutan',
+      description:
+          'Pelajari fitur lanjutan seperti Mail Merge, Style, dan membuat dokumen profesional untuk pekerjaan dan kampus.',
+      category: 'word',
+      thumbnailUrl: 'https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?w=400',
+      level: 'Menengah',
+      moduleCount: 5,
+      duration: '2h 00m',
+      progress: 0.0,
+      isCompleted: false,
+      lessons: [
+        Lesson(id: 'word-2-l1', title: 'Mail Merge', description: 'Penggabungan data surat', videoUrl: '', isCompleted: false),
+        Lesson(id: 'word-2-l2', title: 'Style & Themes', description: 'Pengelolaan style dokumen', videoUrl: '', isCompleted: false),
+        Lesson(id: 'word-2-l3', title: 'Header & Footer', description: 'Membuat header dan footer profesional', videoUrl: '', isCompleted: false),
+        Lesson(id: 'word-2-l4', title: 'Table of Contents', description: 'Membuat daftar isi otomatis', videoUrl: '', isCompleted: false),
+        Lesson(id: 'word-2-l5', title: 'Track Changes', description: 'Melacak perubahan dokumen', videoUrl: '', isCompleted: false),
+      ],
+    ),
+    // --- Microsoft Excel ---
+    Course(
+      id: 'excel-1',
+      title: 'Microsoft Excel: Dasar-Dasar',
+      description:
+          'Memahami konsep dasar Excel: sel, baris, kolom, rumus dasar, dan cara menyusun data yang rapi dan terstruktur.',
+      category: 'excel',
+      thumbnailUrl: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=400',
+      level: 'Pemula',
+      moduleCount: 5,
+      duration: '2h 00m',
+      progress: 0.0,
+      isCompleted: false,
+      lessons: [
+        Lesson(id: 'excel-1-l1', title: 'Pengenalan Excel', description: 'Apa itu Excel dan kegunaannya', videoUrl: '', isCompleted: false),
+        Lesson(id: 'excel-1-l2', title: 'Rumus Dasar', description: 'SUM, AVERAGE, COUNT, dan rumus dasar lain', videoUrl: '', isCompleted: false),
+        Lesson(id: 'excel-1-l3', title: 'Format Sel & Baris', description: 'Formatting sel untuk tampil rapi', videoUrl: '', isCompleted: false),
+        Lesson(id: 'excel-1-l4', title: 'Filter & Sort', description: 'Menyaring & menyusun data dengan cepat', videoUrl: '', isCompleted: false),
+        Lesson(id: 'excel-1-l5', title: 'Basic Charts', description: 'Membuat grafik dasar dari data', videoUrl: '', isCompleted: false),
+      ],
+    ),
+    Course(
+      id: 'excel-2',
+      title: 'Microsoft Excel: Rumus & Analisis',
+      description:
+          'Menguasai rumus lanjutan LIKE IF, VLOOKUP, SUMIF, dan Pivot Table untuk analisis data yang powerful.',
+      category: 'excel',
+      thumbnailUrl: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=400',
+      level: 'Menengah',
+      moduleCount: 5,
+      duration: '2h 30m',
+      progress: 0.0,
+      isCompleted: false,
+      lessons: [
+        Lesson(id: 'excel-2-l1', title: 'Fungsi IF', description: 'Penggunaan rumus IF dan IF bersarang', videoUrl: '', isCompleted: false),
+        Lesson(id: 'excel-2-l2', title: 'VLOOKUP & HLOOKUP', description: 'Pencarian data di tabel', videoUrl: '', isCompleted: false),
+        Lesson(id: 'excel-2-l3', title: 'Fungsi SUMIF & COUNTIF', description: 'Menjumlah/menghitung dengan kondisi', videoUrl: '', isCompleted: false),
+        Lesson(id: 'excel-2-l4', title: 'Pivot Table', description: 'Membuat laporan dinamis data', videoUrl: '', isCompleted: false),
+        Lesson(id: 'excel-2-l5', title: 'Grafik Lanjutan', description: 'Visualisasi data profesional', videoUrl: '', isCompleted: false),
+      ],
+    ),
+    // --- Microsoft PowerPoint ---
+    Course(
+      id: 'ppt-1',
+      title: 'Microsoft PowerPoint: Dasar',
+      description:
+          'Belajar membuat slide presentasi yang menarik mulai dari layout, teks, gambar, hingga animasi dasar.',
+      category: 'powerpoint',
+      thumbnailUrl: 'https://images.unsplash.com/photo-1592155931584-901ac15763e3?w=400',
+      level: 'Pemula',
+      moduleCount: 5,
+      duration: '1h 30m',
+      progress: 0.0,
+      isCompleted: false,
+      lessons: [
+        Lesson(id: 'ppt-1-l1', title: 'Pengenalan PowerPoint', description: 'Apa itu PowerPoint dan kegunaannya', videoUrl: '', isCompleted: false),
+        Lesson(id: 'ppt-1-l2', title: 'Membuat Slide Pertama', description: 'Menyusun slide dasar', videoUrl: '', isCompleted: false),
+        Lesson(id: 'ppt-1-l3', title: 'Desain Slide', description: 'Memilih tema dan layout yang efektif', videoUrl: '', isCompleted: false),
+        Lesson(id: 'ppt-1-l4', title: 'Teks & Gambar', description: 'Menambahkan teks dan gambar ke slide', videoUrl: '', isCompleted: false),
+        Lesson(id: 'ppt-1-l5', title: 'Transisi Slide', description: 'Menambahkan transisi antar slide', videoUrl: '', isCompleted: false),
+      ],
+    ),
+    Course(
+      id: 'ppt-2',
+      title: 'Microsoft PowerPoint: Presentasi Profesional',
+      description:
+          'Menciptakan presentasi yang profesional dan memukau: efek animasi, video, narasi, dan tips presentasi.',
+      category: 'powerpoint',
+      thumbnailUrl: 'https://images.unsplash.com/photo-1557804506-669a67965ba0?w=400',
+      level: 'Mahir',
+      moduleCount: 5,
+      duration: '2h 00m',
+      progress: 0.0,
+      isCompleted: false,
+      lessons: [
+        Lesson(id: 'ppt-2-l1', title: 'Animasi Objek', description: 'Memberikan efek animasi pada objek', videoUrl: '', isCompleted: false),
+        Lesson(id: 'ppt-2-l2', title: 'Animasi Slide', description: 'Efek animasi antar slide', videoUrl: '', isCompleted: false),
+        Lesson(id: 'ppt-2-l3', title: 'Multimedia', description: 'Memasukkan video dan audio', videoUrl: '', isCompleted: false),
+        Lesson(id: 'ppt-2-l4', title: 'Tips Presentasi', description: 'Teknik presentasi yang efektif', videoUrl: '', isCompleted: false),
+        Lesson(id: 'ppt-2-l5', title: 'Export & Print', description: 'Mengekspor dan mencetak presentasi', videoUrl: '', isCompleted: false),
+      ],
+    ),
+  ];
+
+  static List<QuizQuestion> getWordQuizQuestions() => [
+        QuizQuestion(
+          id: 'w1',
+          question: 'Apa fungsi utama Microsoft Word?',
+          options: [
+            'Membuat tabel data',
+            'Membuat dan mengedit dokumen teks',
+            'Membuat slide presentasi',
+            'Membuat rumus matematika',
+          ],
+          correctIndex: 1,
+          explanation: 'Microsoft Word adalah aplikasi pengolah kata untuk membuat dan mengedit dokumen teks.',
+        ),
+        QuizQuestion(
+          id: 'w2',
+          question: 'Tombol Ctrl + S berfungsi untuk?',
+          options: [
+            'Mengetik teks',
+            'Membatalkan perubahan',
+            'Menyimpan dokumen',
+            'Mencetak dokumen',
+          ],
+          correctIndex: 2,
+          explanation: 'Ctrl + S adalah shortcut untuk menyimpan dokumen yang sedang diedit.',
+        ),
+        QuizQuestion(
+          id: 'w3',
+          question: 'Apa itu justify alignment?',
+          options: [
+            'Teks rata tengah',
+            'Teks rata kiri-kanan',
+            'Teks rata kanan',
+            'Teks rata kiri',
+          ],
+          correctIndex: 1,
+          explanation: 'Justify membuat teks rata di sisi kiri dan kanan, membentuk blok rapi.',
+        ),
+        QuizQuestion(
+          id: 'w4',
+          question: 'Bagaimana cara menyalin teks di Word?',
+          options: [
+            'Ctrl + V',
+            'Ctrl + X',
+            'Ctrl + C',
+            'Ctrl + Z',
+          ],
+          correctIndex: 2,
+          explanation: 'Ctrl + C adalah shortcut untuk menyalin teks atau objek di Word.',
+        ),
+        QuizQuestion(
+          id: 'w5',
+          question: 'Fitur untuk menggabungkan banyak dokumen surat adalah?',
+          options: [
+            'Mail Merge',
+            'Table of Contents',
+            'Header & Footer',
+            'Track Changes',
+          ],
+          correctIndex: 0,
+          explanation: 'Mail Merge adalah fitur untuk membuat surat massal dengan campuran data.',
+        ),
+        QuizQuestion(
+          id: 'w6',
+          question: 'Format file default .docx digunakan oleh?',
+          options: [
+            'Microsoft Word',
+            'Microsoft Excel',
+            'Microsoft PowerPoint',
+            'Adobe Acrobat',
+          ],
+          correctIndex: 0,
+          explanation: '.docx adalah format file Microsoft Word default sejak Office 2007.',
+        ),
+        QuizQuestion(
+          id: 'w7',
+          question: 'Ctrl + B berfungsi untuk?',
+          options: [
+            'Memiringkan teks',
+            'Membuat teks tebal',
+            'Menggaris bawahi teks',
+            'Mengganti huruf kapital',
+          ],
+          correctIndex: 1,
+          explanation: 'Ctrl + B adalah shortcut untuk membuat teks menjadi tebal (bold).',
+        ),
+        QuizQuestion(
+          id: 'w8',
+          question: 'Fitur untuk melacak semua perubahan dokumen adalah?',
+          options: [
+            'Spell Check',
+            'Track Changes',
+            'Find & Replace',
+            'AutoCorrect',
+          ],
+          correctIndex: 1,
+          explanation: 'Track Changes mencatat semua perubahan yang dilakukan pada dokumen.',
+        ),
+        QuizQuestion(
+          id: 'w9',
+          question: 'Bagaimana cara memperbaiki kesalahan ketik otomatis?',
+          options: [
+            'AutoFormat',
+            'AutoCorrect',
+            'Mail Merge',
+            'Spell Check',
+          ],
+          correctIndex: 1,
+          explanation: 'AutoCorrect secara otomatis memperbaiki kesalahan ketik yang umum.',
+        ),
+        QuizQuestion(
+          id: 'w10',
+          question: 'Menu untuk mengatur margin dokumen adalah?',
+          options: [
+            'Insert',
+            'Layout',
+            'References',
+            'View',
+          ],
+          correctIndex: 1,
+          explanation: 'Layout menu berisi pengaturan margin, ukuran halaman, dan orientasi dokumen.',
+        ),
+      ];
+
+  static List<QuizQuestion> getExcelQuizQuestions() => [
+        QuizQuestion(
+          id: 'e1',
+          question: 'Rentang sel di Excel ditunjukkan dengan?',
+          options: ['Titik dua (:)', 'Titik koma (;)', 'Tanda hubung (-)', 'Titik (.)'],
+          correctIndex: 0,
+          explanation: 'Rentang sel ditulis dengan titik dua, contoh: A1:B10.',
+        ),
+        QuizQuestion(
+          id: 'e2',
+          question: 'Fungsi SUM digunakan untuk?',
+          options: ['Mengitung rata-rata', 'Menghitung jumlah', 'Mencari nilai maks', 'Mencari nilai min'],
+          correctIndex: 1,
+          explanation: 'SUM menjumlahkan semua nilai di ruas yang ditentukan.',
+        ),
+        QuizQuestion(
+          id: 'e3',
+          question: 'Rumus VLOOKUP digunakan untuk?',
+          options: [
+            'Mencari data di kolom kiri',
+            'Mencari data di kolom kanan',
+            'Menjumlah data',
+            'Membuat grafik',
+          ],
+          correctIndex: 1,
+          explanation: 'VLOOKUP mencari data secara vertikal di kolom paling kanan.',
+        ),
+        QuizQuestion(
+          id: 'e4',
+          question: 'Ctrl + D digunakan untuk?',
+          options: [
+            'Menyalin sel',
+            'Mengisi sel bawah dengan nilai sel di atas',
+            'Menghapus sel',
+            'Memformat teks',
+          ],
+          correctIndex: 1,
+          explanation: 'Ctrl + D menyalin isi sel terpilih ke sel-sel bawahnya.',
+        ),
+        QuizQuestion(
+          id: 'e5',
+          question: 'Apa itu Pivot Table?',
+          options: [
+            'Tabel untuk grafik',
+            'Tabel data statis',
+            'Tabel data dinamis untuk analisis',
+            'Tabel rata-rata',
+          ],
+          correctIndex: 2,
+          explanation: 'Pivot Table adalah tabel interaktif untuk merangkum dan menganalisis data.',
+        ),
+        QuizQuestion(
+          id: 'e6',
+          question: 'Fungsi IF digunakan untuk?',
+          options: [
+            'Menjumlah data',
+            'Membuat kondisi logika',
+            'Mengurutkan data',
+            'Mencari data',
+          ],
+          correctIndex: 1,
+          explanation: 'IF membuat penilaian logika: jika kondisi terpenuhi, kirim nilai X, jika tidak Y.',
+        ),
+        QuizQuestion(
+          id: 'e7',
+          question: 'Ctrl + C berfungsi untuk?',
+          options: [
+            'Memotong',
+            'Menempel',
+            'Menyalin',
+            'Mengganti',
+          ],
+          correctIndex: 2,
+          explanation: 'Ctrl + C adalah shortcut untuk menyalin sel atau data yang dipilih.',
+        ),
+        QuizQuestion(
+          id: 'e8',
+          question: r'APA itu Absolute reference ($)?',
+          options: [
+            'Referensi baris tetap',
+            'Referensi kolom tetap',
+            'Referensi sel atau baris/kolom tidak berubah',
+            'Referensi ke sheet lain',
+          ],
+          correctIndex: 2,
+          explanation: r'Absolute reference ($) membuat referensi tetap tidak bergerak saat menyalin rumus.',
+        ),
+        QuizQuestion(
+          id: 'e9',
+          question: 'Format file Excel selain .xlsx adalah?',
+          options: ['.csv', '.docx', '.txt', 'pdf'],
+          correctIndex: 0,
+          explanation: 'CSV (Comma Separated Values) adalah format data teks umum untuk tabel.',
+        ),
+        QuizQuestion(
+          id: 'e10',
+          question: 'Ctrl + Shift + L digunakan untuk?',
+          options: [
+            'Mengganti format',
+            'Mengaktifkan Filter',
+            'Membuat grafik',
+            'Mencetak dokumen',
+          ],
+          correctIndex: 1,
+          explanation: 'Ctrl + Shift + L adalah shortcut untuk mengaktifkan atau menonaktifkan filter.',
+        ),
+      ];
+
+  static List<QuizQuestion> getPowerPointQuizQuestions() => [
+        QuizQuestion(
+          id: 'p1',
+          question: 'Microsoft PowerPoint digunakan untuk?',
+          options: [
+            'Membuat dokumen teks',
+            'Membuat presentasi slide',
+            'Membuat tabel data',
+            'Mengedit foto',
+          ],
+          correctIndex: 1,
+          explanation: 'PowerPoint adalah aplikasi untuk membuat dan menyajikan presentasi slide.',
+        ),
+        QuizQuestion(
+          id: 'p2',
+          question: 'Fitur untuk mengatur tema seluruh slide adalah?',
+          options: [
+            'Transitions',
+            'Design',
+            'Animations',
+            'Slide Show',
+          ],
+          correctIndex: 1,
+          explanation: 'Tab Design memungkinkan mengaplikasikan tema konsisten ke semua slide.',
+        ),
+        QuizQuestion(
+          id: 'p3',
+          question: 'Apa itu Slide Master?',
+          options: [
+            'Slide pertama',
+            'Templating slide yang terpusat',
+            'Slide terakhir',
+            'Transisi slide',
+          ],
+          correctIndex: 1,
+          explanation: 'Slide Master adalah tampilan untuk mengedit layout dan style semua slide sekaligus.',
+        ),
+        QuizQuestion(
+          id: 'p4',
+          question: 'Fitur untuk menambahkan efek gerakan pada objek adalah?',
+          options: [
+            'Transitions',
+            'Animations',
+            'Effects',
+            'Motion',
+          ],
+          correctIndex: 1,
+          explanation: 'Animations memberikan efek gerakan kepada objek atau teks di dalam slide.',
+        ),
+        QuizQuestion(
+          id: 'p5',
+          question: 'Tombol F5 digunakan untuk?',
+          options: [
+            'Mengedit slide',
+            'Memulai slideshow',
+            'Menyalin slide',
+            'Mencetak slide',
+          ],
+          correctIndex: 1,
+          explanation: 'F5 memulai presentasi slideshow dari slide pertama.',
+        ),
+        QuizQuestion(
+          id: 'p6',
+          question: 'Apa fungsi dari Rehearse Timings?',
+          options: [
+            'Mendekor slide',
+            'Merekam dan menghitung durasi presentasi',
+            'Mencetak slide',
+            'Mengatur transisi',
+          ],
+          correctIndex: 1,
+          explanation: 'Rehearse Timings merekam berapa lama setiap slide ditampilkan saat latihan.',
+        ),
+        QuizQuestion(
+          id: 'p7',
+          question: 'Fitur untuk menyisipkan video ke slide adalah?',
+          options: [
+            'Insert > Video',
+            'Design > Video',
+            'Transitions > Video',
+            'Animations > Video',
+          ],
+          correctIndex: 0,
+          explanation: 'Menu Insert > Video menambahkan video dari file atau URL ke dalam slide.',
+        ),
+        QuizQuestion(
+          id: 'p8',
+          question: 'Ctrl + M digunakan untuk?',
+          options: [
+            'Menghapus slide',
+            'Membuat slide baru',
+            'Menghentikan slideshow',
+            'Memotong slide',
+          ],
+          correctIndex: 1,
+          explanation: 'Ctrl + M adalah shortcut untuk membuat slide baru di PowerPoint.',
+        ),
+        QuizQuestion(
+          id: 'p9',
+          question: 'Apa fungsi morph transition?',
+          options: [
+            'Animasi teks',
+            'Transisi yang menyesuaikan posisi objek antar slide',
+            'Mengganti warna slide',
+            'Memindahkan slide',
+          ],
+          correctIndex: 1,
+          explanation: 'Morph membuat transisi halus dari posisi objek slide sebelumnya ke yang baru.',
+        ),
+        QuizQuestion(
+          id: 'p10',
+          question: 'Bagaimana cara menyematkan objek agar ikut pergeseran slide?',
+          options: [
+            'Jelajah > Insert',
+            'Tambahkan ke Slide Master',
+            'Insert > Object',
+            'Animations > Embed',
+          ],
+          correctIndex: 1,
+          explanation: 'Objek di Slide Master ikut menyebar ke semua slide yang memakai layout tersebut.',
+        ),
+      ];
+
+
+
+}
